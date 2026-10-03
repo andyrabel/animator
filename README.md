@@ -67,4 +67,6 @@ If missing, `animate.py` creates it with sensible defaults on first run.
 - [`books/finding-granny/`](books/finding-granny/) — in progress
 - [`books/seasons-with-dad/`](books/seasons-with-dad/) — scaffolded, awaiting text + interior images
 - [`books/the-farmers-crop/`](books/the-farmers-crop/) — 6 pages, linocut style, needs outpaint
+- [`books/i-like-earth/`](books/i-like-earth/) — 15 clips (cover, 13 joined spreads, solar-system chart); space photography, text burned in
+- [`books/slice-and-ice/`](books/slice-and-ice/) — 9 clips (cover, 6 family spreads, closing verse, menu); watercolour, text burned in
 - [`books/zac-is-back/`](books/zac-is-back/) — 16 pages; prompts written, needs clean plates (burned-in text)
