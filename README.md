@@ -62,6 +62,7 @@ If missing, `animate.py` creates it with sensible defaults on first run.
 
 ## Books
 
+- [`books/big-bad-wolfs-birthday/`](books/big-bad-wolfs-birthday/) — 13 of 14 spreads (02 missing); prompts written, verse burned in
 - [`books/adopt-a-dinosaur/`](books/adopt-a-dinosaur/) — 11 pages (00–10)
 - [`books/finding-granny/`](books/finding-granny/) — in progress
 - [`books/seasons-with-dad/`](books/seasons-with-dad/) — scaffolded, awaiting text + interior images

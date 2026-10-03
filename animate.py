@@ -380,7 +380,7 @@ def main() -> None:
         pages = [args.page.zfill(2)]
     else:
         images = sorted((book / "images").glob("page-*.jpg"))
-        pages = [img.stem.replace("page-", "") for img in images]
+        pages = [re.match(r"page-(\d+)", img.stem).group(1) for img in images]
 
     if not pages:
         print("No pages to process. Add JPEGs to images/ first.")

@@ -4,5 +4,147 @@
   "cost_per_clip_usd": 1.12,
   "cost_per_outpaint_usd": 0.05,
   "pages": [],
-  "generation_log": []
+  "generation_log": [
+    {
+      "page": "01",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:14.868888+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3320x1867) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAE86ADAAQAAAABAAAHSwAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgHSwTzAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAgICAgICAwICAwQDAwMEBQQEBAQFBwUFBQUFBwgHBwcHBwcICAgICAgICAoKCgoKCgsLCwsLDQ0NDQ0NDQ0NDf/bAEMBAgICAwMDBgMDBg0JBwkNDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDf/dAAQAUP/aAAwDAQACEQMRAD8A/fyiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopM84x+NAC0UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB//9D9/KKKKACiiigAooooAKKKKACiiigAooooAKKKKACigkAZNQyXNvFGJZZURCMhmYAEeuTxTsBNRTUdJFDxsGVhkEHII9jTqQBRRRQAUUUUAFFNV1bO0g464NOo... [truncated, 571080 chars total]"
+    },
+    {
+      "page": "02",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:15.235567+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3241x1823) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAEiaADAAQAAAABAAAHHwAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgHHwSJAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAgICAgICAwICAwQDAwMEBQQEBAQFBwUFBQUFBwgHBwcHBwcICAgICAgICAoKCgoKCgsLCwsLDQ0NDQ0NDQ0NDf/bAEMBAgICAwMDBgMDBg0JBwkNDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDf/dAAQASf/aAAwDAQACEQMRAD8A/n/ooooAKKKKALNnAl1eQW0sqwJNKkbSv92MMQCx9l6mv7b/AIH/AAQ+G3wI+H9hoPwk8PaetlcWkUk9xAI1ur9mjXEstxj9/vAGC7dOcmv4h6+rPh3+3B+1d8KfC9r4L8CfEfVLDRLFRHaWcqW96lvGv3Y4jdQzNHGvRUUhQOgFaU5Jb/1+QpRufcn/AAV9+Bvwj+GXj3wx41+H0dlpOteL21CbXdItGRP3kfksl15CHEXmtI+4hcO2TnNfjfXa/EH4jeOfit4pu/G3xF1q71/W73HnXl4+5yF6KoACog7KoCjJwK4qpm03oEY20CiiipGFFFFABXuv7OHwD8W/tKfFvRvhV4RxDLfv519eupaOxsIiPPuXC8kICAo43OyrkZyPDoopbiVIIEaSSRgiIgLMzMcAADkknoK/qu/4Jffsf6t+zp8NtQ8dfEG1WDxn41FvI0Bzv0/TY03w2754ErO7NLgDnauTtBOkI/aey/r+vIznLXlW56x8Iv8Agm1+yT8KdBi0y48FWXjHUCq/adT8SxrqMszqBkrFIDBCCedscY9y... [truncated, 710988 chars total]"
+    },
+    {
+      "page": "03",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:15.531794+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3232x1818) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAEl6ADAAQAAAABAAAHGgAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgHGgSXAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAgICAgICAwICAwQDAwMEBQQEBAQFBwUFBQUFBwgHBwcHBwcICAgICAgICAoKCgoKCgsLCwsLDQ0NDQ0NDQ0NDf/bAEMBAgICAwMDBgMDBg0JBwkNDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDf/dAAQASv/aAAwDAQACEQMRAD8A/n/ooooAKKKKACiiigAooooAKKKKACiiigAooooAK+wf2Hf2jPEP7OH7QHhvxDa6kbTw1rN9a6X4mtZZhFZz6dcSeW0024FQ1oXM6PwV2ldwR3B+PqKGNH9/MUsc8aTQuskcihkdSCrKeQQRwQR0NEqu8brG2xypCsRnBI4OOM4r8Fv+CNnxl+N3jK58RfC3WdVtdS+H/g7S4ZLeK8DNqNpcXkpW3itpRw1sEim3JISU/diPC8D97KS8w21P5AP+CgujfGvwJ8XbvwB8VY9M+x/aJtV0m80m1MEGo200kixTOzZcyxp8joWOw/3sh2+Aq/ss/bz+CHgz4w/s3+OLrWfDNrrniPw54f1PUfD915O7ULS6t4vPxbSoPNAkaJQ8SnbLgKytxX8adTCCirI1rVHUlzsKKKKsxCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACivZNV/Z8+M2ifCnT/jfqnhPUYPBOpyeXBq5izDhmCRyOBlo4pXO2ORwFdsAE7k3eN02mtypRa3CiiikSFFfpJ+wh+w34P/... [truncated, 745952 chars total]"
+    },
+    {
+      "page": "04",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:15.848154+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3234x1819) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAEt6ADAAQAAAABAAAHGwAAAAD/wAARCAcbBLcDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwACAgICAgIDAgIDBAMDAwQFBAQEBAUHBQUFBQUHCAcHBwcHBwgICAgICAgICgoKCgoKCwsLCwsNDQ0NDQ0NDQ0N/9sAQwECAgIDAwMGAwMGDQkHCQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0N/90ABABM/9oADAMBAAIRAxEAPwD+f+iiigAooooAKKKKACivpX4SfseftL/HBILv4c/D/V73TrkI8eqXMP2DTnjc43pdXRihkAxk+WzkDt0z99+Hv+CK37Q+o6PPd+IPFvhTSNQH/HvZrJdXSvx/y1mS3UR8/wB1ZP6VSixqLPxvr6D/AGe/2XvjL+074mfw38KNEa7S2Aa+1S6Y2+mWKnGDPcFSAxzlY0DysMlUIViP19+B/wDwRTkt76PVP2h/GcFxDDKrDSPCxkKTqjg4lvbqGJ1V1BVljgVhnKyAiv3C+HXwy8AfCTwvbeDPhvoVj4e0e15S1sYViVnP3pJCBmSRurOxLE9TRZLcD4r/AGcP+CaX7OHwJ0i1uNe0S18feKdkL3Wra/bR3MKXEfJNpaSBordA/Kk75MAZc4r7oh8F+DrfZ9n0LTIvLO5NlnCu0+ownBrpqKSbQ+eXRhRRRSJCiiigAooooAK/lw/4KZ/tz6j8b/Ft38Efh3dXFn4H8MX89vqEsUjRrrd9bts3SLhSbeB1by1YlXb94RlUI/qGu3tkt5BdyLHEysHLsFG0jnk9OK/hW+MvhvQ/B3xc8a+FPDF1HeaRo/iDU7GwnjZ3V7a3uZEi+ZwGYhAAW5BIJBYYJNLDtoea0UUUCCiup0rw... [truncated, 890876 chars total]"
+    },
+    {
+      "page": "05",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:16.178304+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3192x1795) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAEqqADAAQAAAABAAAHAwAAAAD/wAARCAcDBKoDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9sAQwACAgICAgIDAgIDBAMDAwQFBAQEBAUHBQUFBQUHCAcHBwcHBwgICAgICAgICgoKCgoKCwsLCwsNDQ0NDQ0NDQ0N/9sAQwECAgIDAwMGAwMGDQkHCQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0N/90ABABL/9oADAMBAAIRAxEAPwD9/Md6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKQkDrQAtFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHGeJfh94L8Xm3bxFpFpeva3MV3G8kSlhJE24ZOMsp6MpyGHUV1sFvb2qCK2jSJAMBUUKPyFTUU7iUUtUFFFFIYUUUUAFFFFABRRRQAUUUUAFFFFAH//0P38qKSMuPkba3HOM9KlooTE0mrMy7fUYZ7l7RHV5I87trBsAcHIBBBzx0rUrn7fRLGz1OfUbWMpdXYHnS8EMFzgEdvwFb4960qcv2TKi5WtIWmJIkgJQggHHFPpAoBJA5PWszYWms6JjewXcQoycZJ6... [truncated, 954986 chars total]"
+    },
+    {
+      "page": "06",
+      "step": "outpaint",
+      "status": "error",
+      "timestamp": "2026-08-31T14:17:16.465793+00:00",
+      "error": "[{'loc': ['body'], 'msg': 'The expanded canvas dimensions (3200x1800) exceed the maximum allowed dimension (2560).', 'type': 'value_error', 'url': 'https://docs.fal.ai/errors#value_error', 'input': {'image_url': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQABLAEsAAD/4QDWRXhpZgAATU0AKgAAAAgACAEPAAIAAAAGAAAAbgEQAAIAAAAUAAAAdAESAAMAAAABAAEAAAEaAAUAAAABAAAAiAEbAAUAAAABAAAAkAEoAAMAAAABAAIAAAExAAIAAAALAAAAmIdpAAQAAAABAAAApAAAAABDYW5vbgBDYW5vbiBNRjQ2MDAgU2VyaWVzAAAAASwAAAABAAABLAAAAAFNRiBUb29sYm94AAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAEl6ADAAQAAAABAAAHCAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgHCASXAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAgICAgICAwICAwQDAwMEBQQEBAQFBwUFBQUFBwgHBwcHBwcICAgICAgICAoKCgoKCgsLCwsLDQ0NDQ0NDQ0NDf/bAEMBAgICAwMDBgMDBg0JBwkNDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDf/dAAQASv/aAAwDAQACEQMRAD8A/n/ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiit3w14X8TeNNctfDHg7SL/XdYviy2un6ZbSXl3OUUuwjhhV5HKorMdqnCgnoDQBhUV9z6B/wTV/be8SaRba3p3wuvIbe7jWWNNQ1HTNOuVVhkCS2vLuG4ibnlZI1YHggGvefhN/wR6/ak8a6iv/Cyn0j4daZHOI55Lu7i1a+aIqT5lvb2EksEmGwpWW5gPUjOOS4H5P0V/VH8K/8Agj5+yp4L08D4hjWPiFqUtvEk8l9ey6ZZpOmd8ltBpzwSxrJn7k1xcbQBhs5J+iPDv/BO79izwvC8GmfCrSJleUTE6jLd6m24DGA17POwX1QEKTyRmgD+NSiv7gLP9lT9l/T5YZ7L4QeBIZrZleKVfDemiVHQ5Vg/2fcGBGQc5zXu1tbW9nBHa2kSQQxKFSONQiKo6BVGAB7CgD+B/QtA13xRq9r4f8M6dd6vql6/l2tjYQPc3M74J2xxRqzu2AThQTX174O/4J2ftqeOtJOs6J8KtWtrcSNFs1maz0S53L1P2bUr... [truncated, 746468 chars total]"
+    },
+    {
+      "page": "01",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-08-31T14:30:03.369206+00:00",
+      "error": "[{'type': 'string_too_long', 'loc': ['body', 'prompt'], 'msg': 'String should have at most 2500 characters', 'input': \"> The farmer wants his crops to grow.\\n> He enters the field to sow, sow, sow.\\n> And spreads the seed wherever it can go.\\n> But a black bird swoops in low, low, low,\\n> And the seed's carried off by a big fat crow.\\n\\nUse the uploaded illustration as the starting frame. Preserve the original hand-carved black-and-white linocut exactly \u2014 same bold relief-print shapes, carved gouge marks, stark high contrast, ragged printed border, proportions, and composition. Pure black ink on white paper, no colour and no grey shading. Do not redraw or reinterpret the print. Camera completely static \u2014 no pan, zoom, tilt, or cuts.\\n\\nBegin with a few carved corn seeds scattering down from off the top of the frame \u2014 flung by the unseen sower \u2014 arcing through the air and landing among the grain already on the ground, skittering a little and settling. The seeds are cut in the same bold linocut style, pure black on white. Then the action begins.\\n\\nThe big fat crow fills the foreground, head bowed. It gives slow, deliberate pecks at the scattered grain on the ground, dipping its heavy beak and lifting its head between pecks, throat feathers shifting. One seed is snatched up and held fast in its beak as the crow raises its head. Its glossy back and folded wings ruffle slightly, the carved white flecks flickering like a fresh print. Its clawed feet make small shuffling steps among the seeds.\\n\\nHaving finished pecking, the crow spreads its heavy carved wings, gives one or two slow downbeats, and lifts off the ground, rising and carrying the stolen seed with it as it flies out of the frame. Only the crow moves in this way \u2014 it leaves behind the same stark field of scattered seed.\\n\\nAcross the upper sky the loose flock of small carved birds flaps slowly onward, rising and drifting, a few new birds swooping in low from the edge of the frame. The scattered seeds on the gro... [truncated, 2836 chars total]"
+    },
+    {
+      "page": "02",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-08-31T14:32:41.738697+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/the-farmers-crop/clips/page-02.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-08-31T14:35:47.823362+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/the-farmers-crop/clips/page-03.mp4"
+    },
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-08-31T14:35:48.435421+00:00",
+      "error": "[{'type': 'string_too_long', 'loc': ['body', 'prompt'], 'msg': 'String should have at most 2500 characters', 'input': '> The farmer wants his crops to grow.\\n> He enters the field to sow, sow, sow.\\n> And some seed falls on ground fallow,\\n> And digs its roots in deep below,\\n> And bears its fruit a hundredfold.\\n\\nPreserve the original hand-carved black-and-white linocut exactly \u2014 same bold relief-print shapes, carved gouge marks, stark high contrast, proportions. Pure black ink on white paper, no colour and no grey shading. Do not redraw or reinterpret the print. The only camera move is a single slow, steady zoom out \u2014 no pan, tilt, or cuts.\\n\\nBegin tight on the bare carved furrow-lines of the fallow ground. A few carved corn seeds scatter down from off the top of the frame \u2014 flung by the unseen sower \u2014 arcing through the air and dropping into the soft furrow, settling into the earth. The seeds are cut in the same bold linocut style, pure black on white. Then hold on the two heavy ears of ripe corn standing full and swollen in the foreground, matching the uploaded illustration exactly. They sway gently on the stalk in a light breeze, turning a fraction toward the viewer as if offered up. The peeled-back husks and their long leaf-blades lift and curl slowly, rustling; the rows of carved kernels seem to swell and settle, plump with grain, and a fine dusting of carved flecks drifts down like falling chaff.\\n\\nAcross the shot the camera pulls slowly and smoothly back. The two cobs shrink into the frame and the view widens to reveal that they stand at the front of a whole field \u2014 rank on rank of the same carved corn stalks marching back in furrowed rows, every stalk heavy with cobs, a hundredfold harvest standing thick to the horizon. Keep every added stalk in the identical linocut style, carved in the same bold gouged lines, pure black on white.\\n\\nThe long carved grain-lines of the field ripple slowly as the view opens out.\\n\\nEnd on the wide view: the two first cob... [truncated, 2753 chars total]"
+    },
+    {
+      "page": "05",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-08-31T14:38:23.156529+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/the-farmers-crop/clips/page-05.mp4"
+    },
+    {
+      "page": "06",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-08-31T14:38:24.352154+00:00",
+      "error": "User is locked. Reason: TOP_UP."
+    },
+    {
+      "page": "01",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-01-The-Crow.jpg"
+    },
+    {
+      "page": "02",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-02-Stony-Path.jpg"
+    },
+    {
+      "page": "03",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-03-Hedgerow.jpg"
+    },
+    {
+      "page": "04",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-04-Hundredfold.jpg"
+    },
+    {
+      "page": "05",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-05-Where-Water-Flows.jpg"
+    },
+    {
+      "page": "06",
+      "step": "outpaint",
+      "status": "done",
+      "timestamp": "2026-08-31T14:39:41.087243+00:00",
+      "cost_usd": 0.05,
+      "note": "outpainted at 1440p via scratchpad/outpaint_1440.py",
+      "output": "books/the-farmers-crop/images-wide/page-06-The-Sower.jpg"
+    }
+  ]
 }
