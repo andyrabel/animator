@@ -194,6 +194,7 @@ def outpaint_page(book: Path, page_id: str, meta: dict, meta_path: Path, force: 
         )
 
         img_url = result["images"][0]["url"]
+        dest.parent.mkdir(parents=True, exist_ok=True)
         download(img_url, dest)
         print(f"  [{page_id}] [outpaint] saved → {dest.relative_to(Path.cwd())}")
         log_entry(meta, page_id, "outpaint", "done", cost_usd=COST_OUTPAINT_USD, output=str(dest))
@@ -257,6 +258,7 @@ def animate_page(book: Path, page_id: str, meta: dict, meta_path: Path, force: b
         )
 
         video_url = result["video"]["url"]
+        clip_path.parent.mkdir(parents=True, exist_ok=True)
         download(video_url, clip_path)
         print(f"  [{page_id}] [animate] saved → {clip_path.relative_to(Path.cwd())}")
         log_entry(meta, page_id, "animate", "done", cost_usd=COST_ANIMATE_USD, clip=str(clip_path))

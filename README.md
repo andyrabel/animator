@@ -62,6 +62,7 @@ If missing, `animate.py` creates it with sensible defaults on first run.
 
 ## Books
 
+- [`books/a-useless-book/`](books/a-useless-book/) — 11 clips (spreads 04, 06–11, 13–16; v4-12 missing); `restore_lettering.py` builds `clips-final/` with page 04's display type pasted back
 - [`books/big-bad-wolfs-birthday/`](books/big-bad-wolfs-birthday/) — 13 of 14 spreads (02 missing); prompts written, verse burned in
 - [`books/adopt-a-dinosaur/`](books/adopt-a-dinosaur/) — 11 pages (00–10)
 - [`books/finding-granny/`](books/finding-granny/) — in progress

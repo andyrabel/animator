@@ -1,0 +1,193 @@
+{
+  "book": "a-useless-book",
+  "requires_outpaint": false,
+  "cost_per_clip_usd": 1.12,
+  "cost_per_outpaint_usd": 0.05,
+  "pages": [],
+  "generation_log": [
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:08:07.214532+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-04.mp4'"
+    },
+    {
+      "page": "06",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:12:26.054839+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-06.mp4'"
+    },
+    {
+      "page": "07",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:15:58.945812+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-07.mp4'"
+    },
+    {
+      "page": "08",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:18:50.449218+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-08.mp4'"
+    },
+    {
+      "page": "09",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:21:45.612350+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-09.mp4'"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:25:12.930189+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-10.mp4'"
+    },
+    {
+      "page": "11",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:28:32.325061+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-11.mp4'"
+    },
+    {
+      "page": "13",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:32:23.522600+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-13.mp4'"
+    },
+    {
+      "page": "14",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:36:54.833206+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-14.mp4'"
+    },
+    {
+      "page": "15",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:40:32.445030+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-15.mp4'"
+    },
+    {
+      "page": "16",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-10-03T22:43:04.457897+00:00",
+      "error": "[Errno 2] No such file or directory: '/home/aabel/github/animator/books/a-useless-book/clips/page-16.mp4'"
+    },
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:50.205585+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-04.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "06",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:51.381845+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-06.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "07",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:52.148173+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-07.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "08",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:53.035496+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-08.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "09",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:53.666781+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-09.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:54.404526+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-10.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "11",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:55.294886+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-11.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "13",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:55.845817+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-13.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "14",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:56.473376+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-14.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "15",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:57.110309+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-15.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "16",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:43:57.740803+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-16.mp4",
+      "note": "recovered from fal request history after clips/ dir bug"
+    },
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-10-03T22:48:43.733551+00:00",
+      "cost_usd": 1.12,
+      "clip": "/home/aabel/github/animator/books/a-useless-book/clips/page-04.mp4"
+    }
+  ]
+}
