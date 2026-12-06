@@ -1,0 +1,9 @@
+{
+  "book": "zac-with-a-basket",
+  "requires_outpaint": false,
+  "generate_audio": false,
+  "cost_per_clip_usd": 1.12,
+  "cost_per_outpaint_usd": 0.05,
+  "pages": [],
+  "generation_log": []
+}
