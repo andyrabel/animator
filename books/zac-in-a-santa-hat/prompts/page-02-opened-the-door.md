@@ -19,8 +19,8 @@ slightly in the draught. End with the blue hand open, mid wave, in the doorway.
 Only the hand and striped sleeve show of the visitor: no head, face, or body. The face reveal comes
 on the next page. Do not add anything to the empty room.
 
-**Sound:** the creak of a door hinge, a gust of winter wind, quiet room tone. No dialogue,
-narration, singing, or music.
+**Timing:** 5-second clip: one beat only. 0–2s ("I opened the door"): the door eases open. 2–5s
+("Now who is that?"): the blue hand gives its small wave and holds.
 
 **Style:** keep the delivered mixed-media look intact — soft grey pencil-sketch room on warm white
 paper, flat pale-blue snowy sky, and soft-rendered fuzzy 3D puppet characters. Nothing repainted or

@@ -1,0 +1,203 @@
+{
+  "source": "Zac in a Santa Hat v5-VEED.mp3",
+  "pages": [
+    {
+      "page": "01",
+      "stem": "page-01-sitting-around",
+      "audio": "audio/page-01-sitting-around.mp3",
+      "start": 0.0,
+      "end": 10.39,
+      "audio_seconds": 10.39,
+      "clip_seconds": 11
+    },
+    {
+      "page": "02",
+      "stem": "page-02-opened-the-door",
+      "audio": "audio/page-02-opened-the-door.mp3",
+      "start": 10.39,
+      "end": 15.34,
+      "audio_seconds": 4.95,
+      "clip_seconds": 5
+    },
+    {
+      "page": "03",
+      "stem": "page-03-it-was-zac",
+      "audio": "audio/page-03-it-was-zac.mp3",
+      "start": 15.34,
+      "end": 19.29,
+      "audio_seconds": 3.95,
+      "clip_seconds": 4
+    },
+    {
+      "page": "04",
+      "stem": "page-04-my-crew",
+      "audio": "audio/page-04-my-crew.mp3",
+      "start": 19.29,
+      "end": 27.9,
+      "audio_seconds": 8.61,
+      "clip_seconds": 9
+    },
+    {
+      "page": "05",
+      "stem": "page-05-sang-of-a-manger",
+      "audio": "audio/page-05-sang-of-a-manger.mp3",
+      "start": 27.9,
+      "end": 35.91,
+      "audio_seconds": 8.01,
+      "clip_seconds": 9
+    },
+    {
+      "page": "06",
+      "stem": "page-06-learned-all-the-words",
+      "audio": "audio/page-06-learned-all-the-words.mp3",
+      "start": 35.91,
+      "end": 42.28,
+      "audio_seconds": 6.37,
+      "clip_seconds": 7
+    },
+    {
+      "page": "07",
+      "stem": "page-07-away-in-a-manger-1",
+      "audio": "audio/page-07-away-in-a-manger-1.mp3",
+      "start": 42.28,
+      "end": 70.69,
+      "audio_seconds": 28.41,
+      "clip_seconds": 15,
+      "parts": [
+        {
+          "id": "07a",
+          "audio": "audio/page-07a-away-in-a-manger-1.mp3",
+          "start": 42.28,
+          "end": 56.07,
+          "audio_seconds": 13.79,
+          "clip_seconds": 14
+        },
+        {
+          "id": "07b",
+          "audio": "audio/page-07b-away-in-a-manger-1.mp3",
+          "start": 56.07,
+          "end": 70.69,
+          "audio_seconds": 14.62,
+          "clip_seconds": 15
+        }
+      ],
+      "note": "split at the end of line 2 (silence 13.5-14.1 s): 07a = lines 1-2, 07b = lines 3-4"
+    },
+    {
+      "page": "08",
+      "stem": "page-08-caroling-down-the-street",
+      "audio": "audio/page-08-caroling-down-the-street.mp3",
+      "start": 70.69,
+      "end": 77.96,
+      "audio_seconds": 7.27,
+      "clip_seconds": 8
+    },
+    {
+      "page": "09",
+      "stem": "page-09-whos-this-child",
+      "audio": "audio/page-09-whos-this-child.mp3",
+      "start": 77.96,
+      "end": 86.13,
+      "audio_seconds": 8.17,
+      "clip_seconds": 9
+    },
+    {
+      "page": "10",
+      "stem": "page-10-back-at-my-door",
+      "audio": "audio/page-10-back-at-my-door.mp3",
+      "start": 86.13,
+      "end": 92.42,
+      "audio_seconds": 6.29,
+      "clip_seconds": 7
+    },
+    {
+      "page": "11",
+      "stem": "page-11-hands-so-cold",
+      "audio": "audio/page-11-hands-so-cold.mp3",
+      "start": 92.42,
+      "end": 100.28,
+      "audio_seconds": 7.86,
+      "clip_seconds": 8
+    },
+    {
+      "page": "12",
+      "stem": "page-12-christmas-cake",
+      "audio": "audio/page-12-christmas-cake.mp3",
+      "start": 100.28,
+      "end": 114.72,
+      "audio_seconds": 14.44,
+      "clip_seconds": 15
+    },
+    {
+      "page": "13",
+      "stem": "page-13-zac-taught-me",
+      "audio": "audio/page-13-zac-taught-me.mp3",
+      "start": 114.72,
+      "end": 123.27,
+      "audio_seconds": 8.55,
+      "clip_seconds": 9
+    },
+    {
+      "page": "14",
+      "stem": "page-14-song-spoke-of-jesus",
+      "audio": "audio/page-14-song-spoke-of-jesus.mp3",
+      "start": 123.27,
+      "end": 136.8,
+      "audio_seconds": 13.53,
+      "clip_seconds": 14
+    },
+    {
+      "page": "15",
+      "stem": "page-15-fires-warm-light",
+      "audio": "audio/page-15-fires-warm-light.mp3",
+      "start": 136.8,
+      "end": 144.23,
+      "audio_seconds": 7.43,
+      "clip_seconds": 8
+    },
+    {
+      "page": "16",
+      "stem": "page-16-away-in-a-manger-2",
+      "audio": "audio/page-16-away-in-a-manger-2.mp3",
+      "start": 144.23,
+      "end": 193.47,
+      "audio_seconds": 49.24,
+      "clip_seconds": 15,
+      "parts": [
+        {
+          "id": "16a",
+          "audio": "audio/page-16a-away-in-a-manger-2.mp3",
+          "start": 144.23,
+          "end": 152.5,
+          "audio_seconds": 8.27,
+          "clip_seconds": 9
+        },
+        {
+          "id": "16b",
+          "audio": "audio/page-16b-away-in-a-manger-2.mp3",
+          "start": 152.5,
+          "end": 159.89,
+          "audio_seconds": 7.39,
+          "clip_seconds": 8
+        },
+        {
+          "id": "16c",
+          "audio": "audio/page-16c-away-in-a-manger-2.mp3",
+          "start": 159.89,
+          "end": 174.6,
+          "audio_seconds": 14.71,
+          "clip_seconds": 15
+        },
+        {
+          "id": "16d",
+          "audio": "audio/page-16d-away-in-a-manger-2.mp3",
+          "start": 174.6,
+          "end": 188.83,
+          "audio_seconds": 14.23,
+          "clip_seconds": 15
+        }
+      ],
+      "note": "split at silences: 16a invitation, 16b song line 1, 16c lines 2-3, 16d line 4 + Amen + outro music; the last 4.6 s of pure silence after the music is dropped"
+    }
+  ]
+}

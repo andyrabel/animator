@@ -11,3 +11,4 @@ books/*/*.mp4
 books/*/book.txt
 __pycache__/
 *.pyc
+books/*/preview/

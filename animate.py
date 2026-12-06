@@ -217,15 +217,41 @@ def find_prompt_path(book: Path, page_id: str) -> Path | None:
     return find_page_file(book / "prompts", page_id, "md")
 
 
+def sync_pages(book: Path) -> list[dict]:
+    sync = book / "audio" / "pages.json"
+    return json.loads(sync.read_text())["pages"] if sync.exists() else []
+
+
+def page_parts(book: Path, page_id: str) -> list[str]:
+    """Clip ids for a page: its parts (e.g. 07a, 07b) when audio/pages.json splits it, else itself.
+    A page is split when its audio is longer than one Kling clip can be."""
+    for page in sync_pages(book):
+        if page["page"] == page_id and page.get("parts"):
+            return [part["id"] for part in page["parts"]]
+    return [page_id]
+
+
+def clip_seconds(book: Path, page_id: str) -> int:
+    """Clip length for a page or part: audio/pages.json "clip_seconds" if present, else the default."""
+    for page in sync_pages(book):
+        for entry in [page, *page.get("parts", [])]:
+            if entry.get("id", entry.get("page")) == page_id:
+                return int(entry["clip_seconds"])
+    return int(ANIMATE_DURATION)
+
+
 def animate_page(book: Path, page_id: str, meta: dict, meta_path: Path, force: bool) -> bool:
+    """page_id is a page (07) or one of its parts (07a); a part ends on its page's spread unless
+    images-end/page-07a-*.jpg says otherwise, and starts on images-start/page-07a-*.jpg if present."""
+    base_id = page_id.rstrip("abcdefghij")
     requires_outpaint = meta.get("requires_outpaint", False)
     if requires_outpaint:
-        image_path = find_page_file(book / "images-wide", page_id, "jpg")
+        image_path = find_page_file(book / "images-wide", base_id, "jpg")
         if image_path is None:
             print(f"  [{page_id}] [animate] skip — wide image missing (run outpaint first)")
             return False
     else:
-        image_path = find_page_file(book / "images", page_id, "jpg")
+        image_path = find_page_file(book / "images", base_id, "jpg")
         if image_path is None:
             print(f"  [{page_id}] [animate] skip — source image not found")
             return False
@@ -244,24 +270,35 @@ def animate_page(book: Path, page_id: str, meta: dict, meta_path: Path, force: b
     if prompt.startswith("#"):
         _, _, prompt = prompt.partition("\n")
         prompt = prompt.strip()
-    print(f"  [{page_id}] [animate] submitting to fal.ai …", flush=True)
+    seconds = clip_seconds(book, page_id)
+    cost = COST_PER_SECOND_USD * seconds
+    arguments = {
+        "start_image_url": image_to_data_url(image_path),
+        "prompt": prompt,
+        "duration": str(seconds),
+        "aspect_ratio": ANIMATE_ASPECT_RATIO,
+    }
+    # Entrance pages: images-start/<stem>.jpg is the first frame and the spread is the last,
+    # so the clip lands exactly on the artwork.
+    start_path = find_page_file(book / "images-start", page_id, "jpg")
+    end_path = find_page_file(book / "images-end", page_id, "jpg") or image_path
+    if start_path is not None:
+        arguments["start_image_url"] = image_to_data_url(start_path)
+        arguments["end_image_url"] = image_to_data_url(end_path)
+        print(f"  [{page_id}] [animate] start {start_path.name} → end {end_path.name}")
+    if "generate_audio" in meta:
+        arguments["generate_audio"] = meta["generate_audio"]
+    print(f"  [{page_id}] [animate] submitting {seconds}s clip to fal.ai …", flush=True)
 
     try:
-        result = fal_client.run(
-            ANIMATE_ENDPOINT,
-            arguments={
-                "image_url": image_to_data_url(image_path),
-                "prompt": prompt,
-                "duration": ANIMATE_DURATION,
-                "aspect_ratio": ANIMATE_ASPECT_RATIO,
-            },
-        )
+        result = fal_client.run(ANIMATE_ENDPOINT, arguments=arguments)
 
         video_url = result["video"]["url"]
         clip_path.parent.mkdir(parents=True, exist_ok=True)
         download(video_url, clip_path)
         print(f"  [{page_id}] [animate] saved → {clip_path.relative_to(Path.cwd())}")
-        log_entry(meta, page_id, "animate", "done", cost_usd=COST_ANIMATE_USD, clip=str(clip_path))
+        log_entry(meta, page_id, "animate", "done", cost_usd=round(cost, 3), seconds=seconds,
+                  clip=str(clip_path))
         save_metadata(meta_path, meta)
         return True
 
@@ -297,10 +334,15 @@ def print_status(book: Path, meta: dict) -> None:
 
     for img in images:
         pid = re.match(r"page-(\d+)", img.stem).group(1)
+        parts = page_parts(book, pid)
         page_status = statuses.get(pid, {})
+        if parts != [pid]:
+            done = all(statuses.get(x, {}).get("animate") == "done" for x in parts)
+            page_status = {**page_status, "animate": "done" if done else
+                           f"{sum(statuses.get(x, {}).get('animate') == 'done' for x in parts)}/{len(parts)} parts"}
         has_wide = find_page_file(book / "images-wide", pid, "jpg") is not None
-        has_prompt = find_prompt_path(book, pid) is not None
-        has_clip = (book / "clips" / f"page-{pid}.mp4").exists()
+        has_prompt = all(find_prompt_path(book, x) is not None for x in page_parts(book, pid))
+        has_clip = all((book / "clips" / f"page-{x}.mp4").exists() for x in parts)
         op_status = page_status.get("outpaint", "pending")
         an_status = page_status.get("animate", "pending")
 
@@ -323,7 +365,11 @@ def print_status(book: Path, meta: dict) -> None:
 
     total = len(images)
     outpaint_cost = done_outpaint * meta.get("cost_per_outpaint_usd", COST_OUTPAINT_USD)
-    animate_cost = done_animate * meta.get("cost_per_clip_usd", COST_ANIMATE_USD)
+    animate_cost = sum(
+        e.get("cost_usd", meta.get("cost_per_clip_usd", COST_ANIMATE_USD))
+        for e in meta.get("generation_log", [])
+        if e.get("step", "animate") == "animate" and e["status"] == "done"
+    )
     total_cost = outpaint_cost + animate_cost
 
     print()
@@ -334,7 +380,12 @@ def print_status(book: Path, meta: dict) -> None:
 
     remaining_animate = total - done_animate
     if remaining_animate:
-        est = remaining_animate * meta.get("cost_per_clip_usd", COST_ANIMATE_USD)
+        est = sum(
+            COST_PER_SECOND_USD * clip_seconds(book, part)
+            for img in images
+            for part in page_parts(book, re.match(r"page-(\d+)", img.stem).group(1))
+            if statuses.get(part, {}).get("animate") != "done"
+        )
         if requires_outpaint:
             remaining_outpaint = total - done_outpaint
             est += remaining_outpaint * meta.get("cost_per_outpaint_usd", COST_OUTPAINT_USD)
@@ -379,10 +430,12 @@ def main() -> None:
         sys.exit(f"Book '{args.book}' does not require outpainting (requires_outpaint is false in metadata.json).")
 
     if args.page:
-        pages = [args.page.zfill(2)]
+        pid = args.page if args.page[-1].isalpha() else args.page.zfill(2)
+        pages = [pid] if pid[-1].isalpha() else page_parts(book, pid)
     else:
         images = sorted((book / "images").glob("page-*.jpg"))
-        pages = [re.match(r"page-(\d+)", img.stem).group(1) for img in images]
+        pages = [part for img in images
+                 for part in page_parts(book, re.match(r"page-(\d+)", img.stem).group(1))]
 
     if not pages:
         print("No pages to process. Add JPEGs to images/ first.")

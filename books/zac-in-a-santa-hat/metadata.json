@@ -1,8 +1,283 @@
 {
   "book": "zac-in-a-santa-hat",
   "requires_outpaint": false,
+  "generate_audio": false,
   "cost_per_clip_usd": 1.12,
   "cost_per_outpaint_usd": 0.05,
   "pages": [],
-  "generation_log": []
+  "generation_log": [
+    {
+      "page": "01",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T03:57:19.428111+00:00",
+      "cost_usd": 1.232,
+      "seconds": 11,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-01.mp4"
+    },
+    {
+      "page": "02",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T04:01:32.981835+00:00",
+      "cost_usd": 0.56,
+      "seconds": 5,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-02.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T04:06:13.266026+00:00",
+      "cost_usd": 0.448,
+      "seconds": 4,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-03.mp4"
+    },
+    {
+      "page": "01",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T05:04:54.054977+00:00",
+      "cost_usd": 1.232,
+      "seconds": 11,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-01.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T05:07:52.106140+00:00",
+      "cost_usd": 0.448,
+      "seconds": 4,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-03.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-13T06:20:55.187379+00:00",
+      "cost_usd": 0.448,
+      "seconds": 4,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-03.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-11-14T03:00:00.100772+00:00",
+      "error": "[{'type': 'string_too_long', 'loc': ['body', 'prompt'], 'msg': 'String should have at most 2500 characters', 'input': '> It was Zac standing there, in a red Santa hat!\\n\\nThe first frame continues straight on from the previous page: the front door stands open, and Zac\\'s\\nblue furry hand with its blue-and-cream striped cuff waves into the empty doorway from behind the\\nright-hand side of the door frame. Outside is a flat pale-blue sky with small white snow dots and\\nonly a thin, low strip of snow on the ground. The room is soft grey pencil sketch on warm white\\npaper, with a curtained window and a sketched potted plant on the right. The verse sits on a pale\\npanel inside the window. The last frame is the uploaded end image exactly: Zac standing front-on in\\nthe open doorway on the left. Zac is a fuzzy blue 3D puppet with round brown wood-rim glasses, a pink\\nball nose, a huge open smiling mouth, a blue-and-cream striped jumper, and a red Santa hat with a\\ncream fur trim and a cream pom-pom hanging to the right. He holds an open kraft-paper carol sheet\\nprinted with a treble clef and notes. Camera locked off: no pan, zoom, tilt, or cuts. All lettering\\non the page stays perfectly still, crisp, and unchanged. Do not animate, warp, redraw, or add any\\ntext, letters, or numbers anywhere.\\n\\nThe waving hand gives one more friendly wave, then Zac follows it: he steps out from behind the\\nright side of the door frame into the doorway, looking happy, brings his carol sheet up to his chest\\nwith both hands, turns to face the viewer and stops in his pose from the end frame. The Santa hat\\'s\\npom-pom swings with the step and settles. The snow outside is shallow: he steps lightly over the low\\nstrip of snow, with no deep snow, drifts, or clouds of snow. Snow falls gently outside the window.\\nEnd exactly on the end image.\\n\\nHe does not sing yet: no singing, no mouth opening and closing in rhythm, no floating music notes,\\nand no raising or reading the carol sheet. His expressio... [truncated, 2875 chars total]"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T03:02:58.824285+00:00",
+      "cost_usd": 0.448,
+      "seconds": 4,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-03.mp4"
+    },
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T03:18:41.149645+00:00",
+      "cost_usd": 1.008,
+      "seconds": 9,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-04.mp4"
+    },
+    {
+      "page": "05",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T03:23:04.667879+00:00",
+      "cost_usd": 1.008,
+      "seconds": 9,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-05.mp4"
+    },
+    {
+      "page": "06",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T03:26:58.232115+00:00",
+      "cost_usd": 0.784,
+      "seconds": 7,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-06.mp4"
+    },
+    {
+      "page": "07a",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T15:29:03.895618+00:00",
+      "cost_usd": 1.568,
+      "seconds": 14,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-07a.mp4"
+    },
+    {
+      "page": "07b",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T15:35:45.545574+00:00",
+      "cost_usd": 1.68,
+      "seconds": 15,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-07b.mp4"
+    },
+    {
+      "page": "08",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T16:08:43.834250+00:00",
+      "cost_usd": 0.896,
+      "seconds": 8,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-08.mp4"
+    },
+    {
+      "page": "09",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T16:13:03.480808+00:00",
+      "cost_usd": 1.008,
+      "seconds": 9,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-09.mp4"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T16:18:37.646120+00:00",
+      "cost_usd": 0.784,
+      "seconds": 7,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-10.mp4"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-11-14T16:39:11.145605+00:00",
+      "error": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T17:05:09.786847+00:00",
+      "cost_usd": 0.784,
+      "seconds": 7,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-10.mp4"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "error",
+      "timestamp": "2026-11-14T17:42:53.232081+00:00",
+      "error": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T17:53:37.107293+00:00",
+      "cost_usd": 0.784,
+      "seconds": 7,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-10.mp4"
+    },
+    {
+      "page": "11",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T17:58:26.852630+00:00",
+      "cost_usd": 0.896,
+      "seconds": 8,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-11.mp4"
+    },
+    {
+      "page": "12",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:05:28.450801+00:00",
+      "cost_usd": 1.68,
+      "seconds": 15,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-12.mp4"
+    },
+    {
+      "page": "13",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:09:46.167095+00:00",
+      "cost_usd": 1.008,
+      "seconds": 9,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-13.mp4"
+    },
+    {
+      "page": "11",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:15:34.182955+00:00",
+      "cost_usd": 0.896,
+      "seconds": 8,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-11.mp4"
+    },
+    {
+      "page": "14",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:30:06.658590+00:00",
+      "cost_usd": 1.568,
+      "seconds": 14,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-14.mp4"
+    },
+    {
+      "page": "15",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:34:06.965375+00:00",
+      "cost_usd": 0.896,
+      "seconds": 8,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-15.mp4"
+    },
+    {
+      "page": "16a",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:37:50.362612+00:00",
+      "cost_usd": 1.008,
+      "seconds": 9,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-16a.mp4"
+    },
+    {
+      "page": "16b",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:42:11.396230+00:00",
+      "cost_usd": 0.896,
+      "seconds": 8,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-16b.mp4"
+    },
+    {
+      "page": "16c",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:50:13.484230+00:00",
+      "cost_usd": 1.68,
+      "seconds": 15,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-16c.mp4"
+    },
+    {
+      "page": "16d",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-14T18:56:29.018122+00:00",
+      "cost_usd": 1.68,
+      "seconds": 15,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-16d.mp4"
+    },
+    {
+      "page": "12",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-11-15T02:36:04.719573+00:00",
+      "cost_usd": 1.68,
+      "seconds": 15,
+      "clip": "/home/aabel/github/animator/books/zac-in-a-santa-hat/clips/page-12.mp4"
+    }
+  ]
 }

@@ -75,7 +75,24 @@ clean-plate + srt approach.
 Lettering differs from `book.txt` in two places: p08 has "boots **on** their feet!", and p12 has
 "and topped it with icing, **then** sat down for tea."
 
-## Sound
+## Audio sync
 
-Every prompt asks for ambience/foley only, with no singing or music. The carol and narration are meant
-to be laid over in post.
+The read-aloud/sung track is `audio/Zac in a Santa Hat v5-VEED.mp3` (3:13). It is cut at the
+silences between pages into `audio/page-NN-<slug>.mp3`. Cut times, audio lengths and clip lengths are
+in `audio/pages.json`, and `animate.py` reads each page's `clip_seconds` from there (audio length
+rounded up, clamped to Kling's 3–15 s). p01 also carries the spoken title. p16 carries the
+invitation, the sung verse, "Amen" and the tail.
+
+The prompts carry no sound direction, and `metadata.json` sets `"generate_audio": false`. Each prompt
+has a **Timing** paragraph that ties its motion beats to when each line is heard.
+
+Two pages run past the 15 s cap: p07 (28.4 s of audio) and p16 (49.2 s). They are prompted as slow
+15 s clips and still need extending to fit the audio.
+
+## Start/end frames (default)
+
+Clips end on the spread rather than start on it. `build_start_frames.py` makes a "before" frame per
+page in `images-start/` using FLUX Kontext, composited back only over the region that changes so the
+lettering stays identical. `animate.py` then sends that as the start frame and the spread as the end
+frame. Add each page to `PAGES` in that script with its removal prompt and mask shapes, and check the
+frame before animating. p03 (Zac enters through the empty doorway) was the first.

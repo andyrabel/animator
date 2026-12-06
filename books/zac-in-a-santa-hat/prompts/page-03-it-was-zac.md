@@ -2,29 +2,31 @@
 
 > It was Zac standing there, in a red Santa hat!
 
-Use the uploaded spread as the first frame exactly. The full reveal: Zac stands front-on in the open
-doorway on the left. He is a fuzzy blue 3D puppet with round brown wood-rim glasses, a pink ball
-nose, a huge open smiling mouth, a blue-and-cream striped jumper, and a red Santa hat with a cream
-fur trim and a cream pom-pom hanging to the right. He holds an open kraft-paper carol sheet printed
-with a treble clef and notes. Behind him is the pencil-sketch room: the curtained window with a
-pale-blue snowy sky, and a sketched potted plant on the right. The verse sits on a pale panel inside
-the window. Camera locked off — no pan, zoom, tilt, or cuts. All lettering on the page stays
-perfectly still, crisp, and unchanged; do not animate, warp, redraw, or add any text, letters, or
-numbers anywhere.
+First frame: continuing from the previous page, the front door stands open and Zac's blue furry
+hand with a blue-and-cream striped cuff waves into the empty doorway from behind the right side of
+the door frame. Outside is a flat pale-blue sky with white snow dots and only a thin, low strip of
+snow on the ground. The room is soft grey pencil sketch on warm white paper, with a curtained window
+and a potted plant; the verse sits on a pale panel in the window. Last frame: the uploaded end
+image exactly, with Zac standing front-on in the doorway. Zac is a fuzzy blue 3D puppet with round
+brown glasses, a pink ball nose, a big open smile, a striped jumper and a red Santa hat with a
+cream pom-pom, holding an open kraft-paper carol sheet. Camera locked off: no pan, zoom, tilt, or
+cuts. All lettering stays perfectly still, crisp and unchanged; do not animate, warp, redraw, or
+add any text anywhere.
 
-Zac sings his heart out. His mouth opens and closes in a happy rhythm, his head bobs from side to
-side, and the Santa hat's pom-pom swings with each bob. His eyes blink once behind his glasses, and
-his fuzzy fur ripples softly. He lifts the carol sheet slightly and sways it in time. Snow falls
-gently outside the window, and the plant leaves sway a little. End on Zac mid-song, beaming, the
-pom-pom settling.
+The hand gives one more friendly wave, then Zac follows it: he steps out from behind the right side
+of the door frame into the doorway, looking happy, brings the carol sheet to his chest with both
+hands, turns to face the viewer and stops in his end-frame pose. The pom-pom swings with the step
+and settles. The snow is shallow: he steps lightly over the low strip, with no deep snow, drifts or
+clouds of snow. Snow falls gently outside the window. End exactly on the end image.
 
-Keep Zac's face, glasses, nose and hat exactly as drawn; he is one consistent puppet throughout the
-book.
+He does not sing yet: no singing, no mouth moving in rhythm, no floating music notes, and no
+reading the carol sheet. His expression stays the same happy open smile throughout, with no closed
+mouth, smirk or squint. He stays on the left and never covers the window or the verse panel. Keep
+his face, glasses, nose and hat exactly as drawn.
 
-**Sound:** a gust of winter wind through the open door, soft rustle of paper, faint room tone. No
-dialogue, narration, singing, or music.
+**Timing:** 4-second clip. 0–1s ("It was Zac"): the hand waves. 1–2.5s ("standing there"): Zac
+steps into the doorway and turns to face the viewer. 2.5–4s ("in a red Santa hat!"): he settles
+into his end pose, beaming, and the pom-pom settles.
 
-**Style:** keep the delivered mixed-media look intact — soft grey pencil-sketch room on warm white
-paper, flat pale-blue snowy sky, and soft-rendered fuzzy 3D puppet characters. Nothing repainted or
-restyled, no blending of the looks, no new characters or objects. Static camera, slow, gentle,
-joyful motion.
+**Style:** keep the mixed-media look intact: pencil-sketch room, flat snowy sky, fuzzy 3D puppet.
+Nothing repainted or restyled, no new characters or objects. Static camera, joyful motion.

@@ -1,29 +1,29 @@
-# Who's This Child
+# Who's this Child
 
 > I just stood there and thought, "Who's this child in the hay?
 > And why would he sleep where the animals stay?"
 
-Use the uploaded spread as the first frame exactly. A large thought cloud fills most of the frame
-with a warm golden-sepia storybook stable: baby Jesus, swaddled in cream with a cream hood, sleeps
-in a wooden manger of straw. Gentle stable animals sit around him: the face of a donkey at the top
-right, a cat at the left edge, a yellow chick at the lower left, and a bunny at the lower right. At
-the bottom left corner, the narrator's charcoal flat cap and black glasses peek in, seen from behind
-or in profile, as the thinker. The verse sits on white at the top left. Camera locked off — no pan,
-zoom, tilt, or cuts. All lettering on the page stays perfectly still, crisp, and unchanged; do not
-animate, warp, redraw, or add any text, letters, or numbers anywhere.
+First frame: the uploaded start image. A plain white page with only the verse at the top left and,
+at the bottom left corner, the narrator's charcoal flat cap and black glasses, seen from behind.
+Last frame: the uploaded end image exactly. A large rounded thought picture fills most of the frame
+with a warm golden-sepia storybook stable: baby Jesus, swaddled in cream with a cream hood, sleeps in
+a wooden manger of straw, with gentle stable animals around him (a donkey's face at the top right, a
+cat at the left edge, a yellow chick at the lower left and a bunny at the lower right). Camera locked off: no pan, zoom, tilt, or cuts. All lettering stays perfectly still, crisp and
+unchanged. Do not animate, warp, redraw, or add any text, letters, or numbers anywhere.
 
-Baby Jesus sleeps peacefully, breathing slowly. The donkey gently lowers its head toward the manger
-and blinks. The chick hops a tiny step and tilts its head, the bunny twitches its nose and ears, and
-the cat's whiskers twitch as it blinks slowly. A few dust motes float through warm, glowing light,
-and the straw shifts softly. The narrator's cap tilts slightly, wondering. End on the peaceful
-sleeping baby with the animals watching.
+The narrator's cap tilts slightly, wondering. A soft warm golden glow appears beside the cap and
+blooms outward like a thought, growing smoothly into the rounded golden picture of the stable. The
+sleeping baby in the manger appears first, glowing softly, then the animals gently fade in around
+him. The baby breathes slowly, the donkey lowers its head and blinks, the chick tilts its head, and
+the bunny twitches its nose. A few dust motes float in the warm light. End exactly on the end image.
 
-The narrator is only ever seen from behind (armchair back, flat cap, glasses); never turn them
-around or show their face.
+The narrator is only ever seen from behind; never turn them around or show their face, and nothing
+grows from the cap.
 
-**Sound:** a soft stable hush, a gentle donkey snuffle, a tiny chick cheep, straw rustling. No
-dialogue, narration, singing, or music.
+**Timing:** 9-second clip, paced to the read-aloud. 0–2s ("I just stood there and thought"): the
+cap tilts and the golden glow appears beside it. 2–4.5s ("Who's this child in the hay?"): the
+picture blooms out and the sleeping baby in the manger appears. 5–7.5s ("where the animals stay?"):
+the animals fade in around him, then everything settles.
 
-**Style:** keep the delivered look intact — warm golden-sepia textured storybook illustration in the
-cloud, white surround, and the narrator's soft 3D cap. Nothing repainted or restyled, no new
-figures. Static camera, slow, tender, wondering motion.
+**Style:** keep the delivered look intact: plain white paper, warm golden-sepia storybook stable,
+soft-rendered 3D cap and glasses. Nothing repainted or restyled. Slow, gentle, wondering motion.

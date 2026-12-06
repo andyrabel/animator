@@ -1,32 +1,29 @@
-# Zac Taught Me
+# Then He Taught Me
 
 > Then Zac taught me his song with such patience and care,
 > His love for his Savior was easy to share.
 
-Use the uploaded spread as the first frame exactly. Around a red-and-white gingham tea table on warm
-paper: Zac (blue puppet, red Santa hat, round brown glasses, striped jumper) stands behind the
-table, singing and raising one hand as if conducting. The table holds a slice of fruit Christmas
-cake with holly on a cream plate, two steaming cocoa cups with pink tulip patterns, and an empty
-plate. The small shaggy green puppet peeks over the table on the left. In the foreground are the
+First frame: the uploaded start image. Around a red gingham tea table on warm paper, Zac (blue puppet,
+red Santa hat, round brown glasses, striped jumper) stands behind the table, singing and raising one
+hand as if conducting. The table holds a slice of Christmas cake with holly, two steaming cocoa cups
+and an empty plate. The green puppet peeks over the table on the left. In the foreground are the
 narrator's flat cap and glasses (bottom left), pink pigtails and yellow curls. Music notes float on
-both sides, and at the top right a white thought cloud shows baby Jesus asleep in a straw manger.
-The verse sits at the top left. Camera locked off — no pan, zoom, tilt, or cuts. All lettering on
-the page stays perfectly still, crisp, and unchanged; do not animate, warp, redraw, or add any text,
-letters, or numbers anywhere.
+both sides. The top right is plain paper. Last frame: the uploaded end image exactly, with a white
+thought cloud at the top right showing baby Jesus asleep in a straw manger. Camera locked off: no pan, zoom, tilt, or cuts. All lettering stays perfectly still, crisp and
+unchanged. Do not animate, warp, redraw, or add any text, letters, or numbers anywhere.
 
 Zac sings with patience and care, his mouth moving slowly and warmly and his raised hand gently
-beating time like a teacher. The music notes drift and bob. The narrator's cap nods along in time,
-learning the tune. Steam curls up from the cocoa cups. The green puppet sways happily. In the
-thought cloud, baby Jesus sleeps peacefully, breathing gently, and the cloud glows softly. End with
-Zac smiling, mid-beat, and the narrator nodding along.
+beating time like a teacher. The narrator's cap nods along in time, learning the tune. The music
+notes drift and bob, steam curls up from the cocoa, and the green puppet sways happily. Then a soft
+white thought cloud puffs into being at the top right, beside Zac's hat, and baby Jesus asleep in the
+manger appears inside it with a gentle glow. End exactly on the end image.
 
-The narrator is only ever seen from behind (armchair back, flat cap, glasses); never turn them
-around or show their face.
+The narrator is only ever seen from behind; never turn them around or show their face, and nothing
+grows from the cap.
 
-**Sound:** cosy room ambience, a soft clink of a teacup on a saucer, a gentle crackle of a fire
-offscreen. No dialogue, narration, singing, or music.
+**Timing:** 9-second clip, paced to the read-aloud. 0–4.5s ("Then Zac taught me his song with such
+patience and care"): Zac beats time and the cap nods along. 5–8s ("His love for his Savior"): the
+thought cloud puffs in and the baby in the manger appears.
 
-**Style:** keep the delivered mixed-media look intact — soft grey pencil-sketch room on warm white
-paper, flat pale-blue snowy sky, and soft-rendered fuzzy 3D puppet characters. Nothing repainted or
-restyled, no blending of the looks, no new characters or objects. Static camera, slow, gentle,
-joyful motion.
+**Style:** keep the mixed-media look intact: warm paper, fuzzy 3D puppets, glossy 3D tableware.
+Nothing repainted or restyled. Gentle, warm motion.

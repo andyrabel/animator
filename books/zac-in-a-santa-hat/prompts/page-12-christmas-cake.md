@@ -5,29 +5,31 @@
 > So we layered on marzipan, smooth as could be;
 > And we topped it with icing and sat down for tea.
 
-Use the uploaded spread as the first frame exactly. A pencil-sketch kitchen on warm paper, with a
-whisk and pans hanging on the wall and a stove at the back. Zac (blue puppet, red Santa hat, round
-brown glasses, striped jumper) stands behind a red-and-white gingham table, waving one hand with his
-mouth wide open. At the centre is a round fruit Christmas cake on a golden board, with a yellow
-marzipan layer and thick white icing dripping down the sides, topped with green holly leaves and
-three red berries. The green puppet's eyes peek over the table edge at the left. In the foreground
-are the backs of heads: the narrator's flat cap and glasses, the pink puppet's pigtails and the
-yellow puppet's curls. The verse sits at the top right and on a pale panel at the right. Camera
-locked off — no pan, zoom, tilt, or cuts. All lettering on the page stays perfectly still, crisp,
-and unchanged; do not animate, warp, redraw, or add any text, letters, or numbers anywhere.
+First frame: the uploaded start image. A pencil-sketch kitchen on warm paper, with a whisk and pans on
+the wall. Zac (blue puppet, red Santa hat, round brown glasses, striped jumper) stands behind a red
+gingham table, one hand raised beside his head and his mouth wide open. At the centre is a plain, bare round fruitcake on a
+gold board. The green puppet peeks over the table at the left; in the foreground are the narrator's
+flat cap and glasses, pink pigtails and yellow curls. Last frame: the uploaded end image exactly: the
+cake now has a yellow marzipan layer, thick white icing dripping down its sides, and green holly
+with three red berries on top. Camera locked off: no pan, zoom, tilt, or cuts. All lettering stays perfectly still, crisp and
+unchanged. Do not animate, warp, redraw, or add any text, letters, or numbers anywhere.
 
-Zac waves happily and admires the cake, his head bobbing and his pom-pom swinging. The white icing
-glistens and a drip slowly creeps a little further down the side. The holly leaves give a tiny
-festive sparkle. The green puppet's eyes widen and it rises up slightly over the table edge, hungry.
-The pink pigtails and the yellow curls in the foreground bounce with excitement. End with everyone
-gazing at the finished cake.
+Zac lowers his raised hand and leans in to study the plain cake, head tilted, considering it. Then he
+lays a smooth sheet of yellow marzipan over the top and pats it down with his open hand, smoothing it
+flat. Then he tips thick white icing over the top and it slowly drips down the sides in soft waves,
+and he carefully sets the holly leaves and three red berries on top, which settle with a little
+festive bounce and sparkle. Zac never waves. He steps back and lifts his hand beside his head in a
+proud "ta-da", mouth open in delight. The green puppet's eyes widen and it rises up over the table
+edge, hungry, and the pigtails and curls bounce with excitement. End exactly on the end image.
 
-The narrator is only ever seen from behind (armchair back, flat cap, glasses); never turn them
-around or show their face.
+The narrator is only ever seen from behind; never turn them around or show their face, and nothing
+grows from the cap.
 
-**Sound:** cosy kitchen ambience, a soft clink of a plate, a happy little gasp. No dialogue,
-narration, singing, or music.
+**Timing:** 15-second clip, paced to the read-aloud. 0–6.5s ("started a Christmas cake … plain as it
+cooled on the tray"): the bare cake; Zac lowers his hand and leans in to look it over. 6.5–10s ("we
+layered on marzipan"): Zac lays on the marzipan and pats it smooth. 10–14s ("topped it with icing"):
+Zac pours the icing, it flows down, he places the holly, and everyone bounces. 14–15s: Zac lifts his
+hand in a proud "ta-da" to land on the end image.
 
-**Style:** keep the delivered mixed-media look intact — soft grey pencil-sketch kitchen,
-soft-rendered fuzzy 3D puppets, glossy 3D cake and gingham table. Nothing repainted or restyled, no
-new characters or objects. Static camera, slow, gentle, joyful motion.
+**Style:** keep the mixed-media look intact: pencil-sketch kitchen, fuzzy 3D puppets, glossy 3D cake.
+Nothing repainted or restyled. Gentle, joyful motion.
