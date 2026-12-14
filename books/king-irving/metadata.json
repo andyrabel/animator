@@ -1,0 +1,154 @@
+{
+  "book": "king-irving",
+  "requires_outpaint": false,
+  "generate_audio": false,
+  "cost_per_clip_usd": 1.12,
+  "cost_per_outpaint_usd": 0.05,
+  "pages": [],
+  "generation_log": [
+    {
+      "page": "00",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T00:59:00.338823+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-00.mp4"
+    },
+    {
+      "page": "01",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:01:34.018823+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-01.mp4"
+    },
+    {
+      "page": "02",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:04:07.219658+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-02.mp4"
+    },
+    {
+      "page": "03",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:06:32.194749+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-03.mp4"
+    },
+    {
+      "page": "04",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:09:48.290896+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-04.mp4"
+    },
+    {
+      "page": "05",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:12:41.675864+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-05.mp4"
+    },
+    {
+      "page": "06",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:14:48.653661+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-06.mp4"
+    },
+    {
+      "page": "07",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:18:01.465480+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-07.mp4"
+    },
+    {
+      "page": "08",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:20:13.993291+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-08.mp4"
+    },
+    {
+      "page": "09",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:23:25.726959+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-09.mp4"
+    },
+    {
+      "page": "10",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:26:09.362751+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-10.mp4"
+    },
+    {
+      "page": "11",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:28:52.183237+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-11.mp4"
+    },
+    {
+      "page": "12",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:34:24.231501+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-12.mp4"
+    },
+    {
+      "page": "13",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:36:56.544470+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-13.mp4"
+    },
+    {
+      "page": "14",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:39:46.807555+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-14.mp4"
+    },
+    {
+      "page": "15",
+      "step": "animate",
+      "status": "done",
+      "timestamp": "2026-12-14T01:42:28.565435+00:00",
+      "cost_usd": 1.12,
+      "seconds": 10,
+      "clip": "/home/aabel/github/animator/books/king-irving/clips/page-15.mp4"
+    }
+  ]
+}
